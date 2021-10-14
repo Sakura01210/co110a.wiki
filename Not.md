@@ -1,3 +1,4 @@
+```html
 // This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
@@ -7,7 +8,6 @@
  * Not gate:
  * out = not in
  */
-```html
 CHIP Not {
     IN in;
     OUT out;
